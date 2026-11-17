@@ -1,0 +1,142 @@
+[
+  {
+    "document_id": "DOC-1001",
+    "tenant_id": "TENANT-001",
+    "title": "Missing Documentation Procedure for Disability Claims",
+    "document_type": "procedure",
+    "status": "active",
+    "content": "When an attending physician statement is missing, the assigned adjuster must record the missing item and send the claimant a reminder within three business days. The claim remains in pending-information status until the statement is received and validated. If the document remains outstanding for ten business days, the adjuster must contact the medical provider and escalate the case to a claims manager. Customer-service staff may explain the missing requirement but must not make a coverage decision.",
+    "source_uri": "kb://tenant-001/claims/disability/missing-documentation",
+    "version": "2.1",
+    "language": "en-CA",
+    "effective_at": "2026-01-15T00:00:00Z",
+    "updated_at": "2026-08-20T00:00:00Z",
+    "authorized_roles": [
+      "customer_service",
+      "claims_adjuster",
+      "claims_manager"
+    ],
+    "tags": [
+      "disability",
+      "missing-documentation",
+      "claim-delay"
+    ]
+  },
+  {
+    "document_id": "DOC-1002",
+    "tenant_id": "TENANT-001",
+    "title": "Claim Status Communication FAQ",
+    "document_type": "faq",
+    "status": "active",
+    "content": "Employees may provide factual status updates using information already recorded in the claim and case systems. For pending-information claims, state which document is outstanding, when the latest reminder was sent, and the next scheduled follow-up. Do not promise an approval date or interpret policy coverage. Route coverage questions to an adjuster and escalated complaints to a claims manager.",
+    "source_uri": "kb://tenant-001/customer-service/claim-status-faq",
+    "version": "1.4",
+    "language": "en-CA",
+    "effective_at": "2026-02-01T00:00:00Z",
+    "updated_at": "2026-07-10T00:00:00Z",
+    "authorized_roles": [
+      "customer_service",
+      "claims_adjuster",
+      "claims_manager"
+    ],
+    "tags": [
+      "customer-service",
+      "status-update",
+      "faq"
+    ]
+  },
+  {
+    "document_id": "DOC-1003",
+    "tenant_id": "TENANT-001",
+    "title": "Beneficiary Identity Verification Policy",
+    "document_type": "policy",
+    "status": "active",
+    "content": "Life-claim payments require verified beneficiary identity before approval. A mismatch in legal name, date of birth, government identification, or banking ownership must be referred to Compliance. The claim must remain under review while verification is incomplete. Only claims managers and compliance officers may access the verification evidence or clear the review hold. All decisions must be documented in the case audit history.",
+    "source_uri": "kb://tenant-001/compliance/beneficiary-verification",
+    "version": "3.0",
+    "language": "en-CA",
+    "effective_at": "2026-03-01T00:00:00Z",
+    "updated_at": "2026-09-05T00:00:00Z",
+    "authorized_roles": [
+      "claims_manager",
+      "compliance_officer"
+    ],
+    "tags": [
+      "life-claim",
+      "beneficiary",
+      "identity-verification",
+      "compliance"
+    ]
+  },
+  {
+    "document_id": "DOC-2001",
+    "tenant_id": "TENANT-002",
+    "title": "Employer Statement Review Procedure",
+    "document_type": "procedure",
+    "status": "active",
+    "content": "Disability employer statements must include the claimant's role, final date worked, regular schedule, salary, and expected return-to-work information. If a required field is incomplete, mark the claim as pending information and request a corrected statement. The request must identify the missing fields and provide a secure resubmission channel. Escalate after two failed follow-ups or when the service deadline is at risk.",
+    "source_uri": "kb://tenant-002/claims/disability/employer-statement",
+    "version": "2.3",
+    "language": "en-CA",
+    "effective_at": "2026-01-20T00:00:00Z",
+    "updated_at": "2026-09-18T00:00:00Z",
+    "authorized_roles": [
+      "customer_service",
+      "claims_adjuster",
+      "claims_manager"
+    ],
+    "tags": [
+      "disability",
+      "employer-statement",
+      "missing-documentation"
+    ]
+  },
+  {
+    "document_id": "DOC-2002",
+    "tenant_id": "TENANT-002",
+    "title": "Health Claim Payment FAQ",
+    "document_type": "faq",
+    "status": "active",
+    "content": "A paid claim has completed adjudication and payment processing. Employees may confirm the payment date, approved amount, and delivery method shown in the claim record. Electronic payments may require additional bank processing time. If the customer reports that payment has not arrived after five business days, open a payment-trace case and assign it to an adjuster.",
+    "source_uri": "kb://tenant-002/customer-service/health-payment-faq",
+    "version": "1.2",
+    "language": "en-CA",
+    "effective_at": "2026-04-01T00:00:00Z",
+    "updated_at": "2026-08-12T00:00:00Z",
+    "authorized_roles": [
+      "customer_service",
+      "claims_adjuster",
+      "claims_manager"
+    ],
+    "tags": [
+      "health",
+      "payment",
+      "customer-service",
+      "faq"
+    ]
+  },
+  {
+    "document_id": "DOC-2003",
+    "tenant_id": "TENANT-002",
+    "title": "Explaining Travel Claim Denials",
+    "document_type": "knowledge_article",
+    "status": "active",
+    "content": "A denial explanation must identify the relevant policy exclusion and connect it to the documented facts without introducing unsupported assumptions. Customer-service representatives may read the recorded decision but may not reinterpret it. Requests for reconsideration must be recorded as a new case and routed to a claims manager. Compliance review is required if the customer alleges discrimination, privacy misuse, or inconsistent policy application.",
+    "source_uri": "kb://tenant-002/claims/travel/denial-explanations",
+    "version": "1.5",
+    "language": "en-CA",
+    "effective_at": "2026-02-10T00:00:00Z",
+    "updated_at": "2026-06-30T00:00:00Z",
+    "authorized_roles": [
+      "customer_service",
+      "claims_manager",
+      "compliance_officer"
+    ],
+    "tags": [
+      "travel",
+      "denial",
+      "policy-exclusion",
+      "communication"
+    ]
+  }
+]
