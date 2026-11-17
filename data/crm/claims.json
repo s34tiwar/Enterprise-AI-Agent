@@ -1,0 +1,114 @@
+[
+  {
+    "claim_id": "CLM-1001",
+    "tenant_id": "TENANT-001",
+    "customer_id": "CUST-1001",
+    "policy_number": "POL-1001",
+    "claim_type": "disability",
+    "status": "pending_information",
+    "amount_claimed": "12500.50",
+    "currency": "CAD",
+    "filed_at": "2026-09-28T14:05:00Z",
+    "updated_at": "2026-10-07T16:40:00Z",
+    "assigned_adjuster_id": "USR-1101",
+    "delay_reason": "Attending physician statement has not been received.",
+    "authorized_roles": [
+      "claims_adjuster",
+      "claims_manager",
+      "compliance_officer"
+    ]
+  },
+  {
+    "claim_id": "CLM-1002",
+    "tenant_id": "TENANT-001",
+    "customer_id": "CUST-1002",
+    "policy_number": "POL-1002",
+    "claim_type": "travel",
+    "status": "approved",
+    "amount_claimed": "1840.75",
+    "currency": "CAD",
+    "filed_at": "2026-08-11T12:25:00Z",
+    "updated_at": "2026-08-18T15:10:00Z",
+    "assigned_adjuster_id": "USR-1102",
+    "delay_reason": null,
+    "authorized_roles": [
+      "claims_adjuster",
+      "claims_manager",
+      "compliance_officer"
+    ]
+  },
+  {
+    "claim_id": "CLM-1003",
+    "tenant_id": "TENANT-001",
+    "customer_id": "CUST-1003",
+    "policy_number": "POL-1003",
+    "claim_type": "life",
+    "status": "under_review",
+    "amount_claimed": "250000.00",
+    "currency": "CAD",
+    "filed_at": "2026-09-03T09:30:00Z",
+    "updated_at": "2026-10-09T18:15:00Z",
+    "assigned_adjuster_id": "USR-1103",
+    "delay_reason": "Beneficiary identity verification requires compliance review.",
+    "authorized_roles": [
+      "claims_manager",
+      "compliance_officer"
+    ]
+  },
+  {
+    "claim_id": "CLM-2001",
+    "tenant_id": "TENANT-002",
+    "customer_id": "CUST-2001",
+    "policy_number": "POL-2001",
+    "claim_type": "health",
+    "status": "paid",
+    "amount_claimed": "3275.20",
+    "currency": "CAD",
+    "filed_at": "2026-07-14T10:00:00Z",
+    "updated_at": "2026-07-22T13:35:00Z",
+    "assigned_adjuster_id": "USR-2201",
+    "delay_reason": null,
+    "authorized_roles": [
+      "claims_adjuster",
+      "claims_manager",
+      "compliance_officer"
+    ]
+  },
+  {
+    "claim_id": "CLM-2002",
+    "tenant_id": "TENANT-002",
+    "customer_id": "CUST-2002",
+    "policy_number": "POL-2002",
+    "claim_type": "disability",
+    "status": "pending_information",
+    "amount_claimed": "8600.00",
+    "currency": "CAD",
+    "filed_at": "2026-10-02T08:50:00Z",
+    "updated_at": "2026-10-12T11:45:00Z",
+    "assigned_adjuster_id": "USR-2202",
+    "delay_reason": "Employer statement is incomplete and requires resubmission.",
+    "authorized_roles": [
+      "claims_adjuster",
+      "claims_manager",
+      "compliance_officer"
+    ]
+  },
+  {
+    "claim_id": "CLM-2003",
+    "tenant_id": "TENANT-002",
+    "customer_id": "CUST-2003",
+    "policy_number": "POL-2003",
+    "claim_type": "travel",
+    "status": "denied",
+    "amount_claimed": "4900.00",
+    "currency": "CAD",
+    "filed_at": "2026-06-06T17:20:00Z",
+    "updated_at": "2026-06-16T14:00:00Z",
+    "assigned_adjuster_id": "USR-2203",
+    "delay_reason": null,
+    "authorized_roles": [
+      "claims_manager",
+      "compliance_officer"
+    ]
+  }
+]
