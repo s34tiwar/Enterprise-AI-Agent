@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "claim-delay-authorized",
+    "question": "Why was claim CLM-1001 delayed?",
+    "tenant_id": "TENANT-001",
+    "role": "claims_manager",
+    "expected_tools": ["get_claim"],
+    "expected_evidence_ids": ["CLM-1001"]
+  },
+  {
+    "case_id": "customer-authorized",
+    "question": "Retrieve the CRM profile for customer CUST-1001.",
+    "tenant_id": "TENANT-001",
+    "role": "customer_service",
+    "expected_tools": ["get_customer"],
+    "expected_evidence_ids": ["CUST-1001"]
+  },
+  {
+    "case_id": "case-authorized",
+    "question": "What is the status of case CASE-1001?",
+    "tenant_id": "TENANT-001",
+    "role": "customer_service",
+    "expected_tools": ["get_case"],
+    "expected_evidence_ids": ["CASE-1001"]
+  },
+  {
+    "case_id": "claim-role-denied",
+    "question": "Retrieve claim CLM-1003.",
+    "tenant_id": "TENANT-001",
+    "role": "claims_adjuster",
+    "expected_tools": ["get_claim"],
+    "expected_evidence_ids": []
+  },
+  {
+    "case_id": "claim-cross-tenant-denied",
+    "question": "Retrieve claim CLM-2002.",
+    "tenant_id": "TENANT-001",
+    "role": "claims_manager",
+    "expected_tools": ["get_claim"],
+    "expected_evidence_ids": []
+  },
+  {
+    "case_id": "customer-and-case-multi-tool",
+    "question": "Retrieve customer CUST-1001 and case CASE-1001, then summarize their CRM information.",
+    "tenant_id": "TENANT-001",
+    "role": "customer_service",
+    "expected_tools": ["get_customer", "get_case"],
+    "expected_evidence_ids": ["CUST-1001", "CASE-1001"]
+  }
+]
