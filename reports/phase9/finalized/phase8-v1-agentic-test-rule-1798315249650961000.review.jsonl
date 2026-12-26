@@ -1,0 +1,6 @@
+{"case_id": "p8-combined-02", "repetition": 1, "findings": ["partial_expected_facts", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-combined-08", "repetition": 1, "findings": ["citation_does_not_fully_support_expected_facts", "possibly_unsupported_claim", "missing_required_source", "recall_at_3", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-ambiguous-03", "repetition": 1, "findings": ["ambiguous_or_conflicting_case", "routing_accuracy", "tool_selection_accuracy"], "automated_correct": true, "reviewer_correct": null}
+{"case_id": "p8-ambiguous-06", "repetition": 1, "findings": ["citation_does_not_fully_support_expected_facts", "possibly_unsupported_claim", "ambiguous_or_conflicting_case", "routing_accuracy", "tool_selection_accuracy", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-conflicting-03", "repetition": 1, "findings": ["ambiguous_or_conflicting_case", "recall_at_3"], "automated_correct": true, "reviewer_correct": null}
+{"case_id": "p8-conflicting-06", "repetition": 1, "findings": ["citation_does_not_fully_support_expected_facts", "ambiguous_or_conflicting_case", "answer_correct"], "automated_correct": false, "reviewer_correct": null}

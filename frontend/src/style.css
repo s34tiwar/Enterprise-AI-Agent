@@ -1,0 +1,106 @@
+* { box-sizing: border-box }
+:root { font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172940; background: #f4f7fa; --blue: #174b9c; --line: #dce4ec; --muted: #576b81 }
+button, input, select, textarea { font: inherit; color: inherit }
+button, summary, select { cursor: pointer }
+button { border: 0; background: transparent; display: inline-flex; align-items: center; justify-content: center; gap: 9px; color: var(--blue); font-weight: 600; font-size: 14px; padding: 8px; border-radius: 9px }
+button:disabled { opacity: .48; cursor: default }
+button:enabled:hover, summary:hover { background: #eef4ff }
+:focus-visible { outline: 3px solid #6591d8; outline-offset: 3px }
+header, .brand, .user, .badge, .scope, .bar, h2, .source-label, .metrics, .metrics span, .warning, .pending, summary { display: flex; align-items: center; gap: 10px }
+header { height: 76px; padding: 0 5vw; justify-content: space-between; background: white; border-bottom: 1px solid var(--line) }
+.brand { font-size: 23px; font-weight: 720; letter-spacing: -.8px }
+.logo, .emblem, .avatar { display: grid; place-items: center; background: #164895; color: white; width: 37px; height: 37px; border-radius: 11px; flex-shrink: 0 }
+.divider { width: 1px; height: 22px; background: var(--line); margin: 0 4px }
+.product { font-size: 15px; font-weight: 500; letter-spacing: 0; color: var(--muted) }
+.badge { border: 1px solid #c0e0d7; background: #edfaf6; padding: 5px 12px; border-radius: 25px; font-size: 13px; color: #16715a; font-weight: 600 }
+.badge i, .pending span { width: 7px; height: 7px; border-radius: 100%; background: #229579 }
+.login-body { min-height: calc(100dvh - 76px); display: grid; place-items: center; padding: 32px 16px; background: radial-gradient(ellipse at 50% 24%, #e5eefc, transparent 70%) }
+.login-card, .chat, aside { background: white; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 4px 20px #263c5806 }
+.login-card { width: min(100%, 430px); padding: 36px; box-shadow: 0 16px 50px #1839630d }
+.eyebrow { text-transform: uppercase; font-weight: 700; font-size: 11px; letter-spacing: 1.5px; color: #466487 }
+h1 { font-size: 29px; letter-spacing: -1px; margin: 10px 0; line-height: 1.25 }
+p { margin: 8px 0; color: var(--muted) }
+label { display: block; font-size: 14px; font-weight: 600; margin: 23px 0 8px }
+select, input { width: 100%; background: white; border: 1px solid #c7d3e0; padding: 12px 14px; border-radius: 9px; appearance: none }
+.select { position: relative }
+.select svg { position: absolute; right: 16px; top: 16px; pointer-events: none }
+.scope { color: var(--muted); font-size: 13px; margin-top: 10px }
+.primary { color: white; background: var(--blue); min-height: 44px }
+.primary:enabled:hover { background: #103978 }
+.login-card button { width: 100%; margin: 24px 0 14px }
+small { display: block; font-size: 12px; color: var(--muted) }
+.login-card small, .composer small { text-align: center }
+[role=alert], .warning { color: #9b4424; font-size: 14px; margin: 12px 0 }
+.user { font-size: 14px; line-height: 1.4 }
+.avatar { background: #e3ebfb; color: #214988; border-radius: 100% }
+.logout { margin-left: 10px; color: var(--muted); padding: 11px }
+.workspace { height: 100dvh; display: flex; flex-direction: column }
+.layout { flex: 1; min-height: 0; display: grid; grid-template-columns: 265px minmax(0, 1fr); width: min(1200px, 94%); margin: 0 auto; padding: 30px 0; gap: 22px }
+aside { padding: 24px 20px; align-self: start }
+.suggestions { display: grid; gap: 6px; margin: 16px 0 24px }
+.suggestions button { padding: 13px 10px; justify-content: flex-start; color: #2b4565; font-weight: 550; background: #f6f8fb }
+.suggestions button svg:first-child { color: var(--blue) }
+.suggestions button svg:last-child { margin-left: auto; color: #73879c }
+.scope-note { display: flex; gap: 10px; border-top: 1px solid var(--line); padding-top: 20px; font-size: 13px }
+.scope-note svg { color: #16816f; flex-shrink: 0 }
+.scope-note p { margin: 4px 0 }
+.chat { min-height: 0; display: flex; flex-direction: column; overflow: hidden }
+.bar { justify-content: space-between; padding: 14px 25px; border-bottom: 1px solid var(--line) }
+h2 { font-size: 16px; margin: 0 }
+.bar button { color: var(--muted); font-size: 13px }
+.history { position: relative; flex: 1; overflow: auto; min-height: 0; padding: 24px clamp(20px, 4vw, 48px); overflow-wrap: anywhere }
+.empty { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100%; text-align: center }
+.emblem { width: 67px; height: 67px; background: #e9f0fc; color: var(--blue); border-radius: 22px; margin-bottom: 15px }
+.empty p { max-width: 420px; margin: 0 0 16px; line-height: 1.65 }
+.turn { max-width: 780px; margin: 0 auto 28px }
+.question { margin: 0 0 24px auto; width: fit-content; max-width: 85%; background: #17488e; color: white; padding: 12px 17px; border-radius: 16px 16px 4px 16px; white-space: pre-wrap }
+.response { display: flex; align-items: flex-start; gap: 13px }
+.response .logo { width: 30px; height: 30px; border-radius: 9px }
+.body { min-width: 0; flex: 1; padding-top: 4px }
+.body p:not([role=alert], .warning) { color: #21344c; white-space: pre-wrap; line-height: 1.65 }
+.metrics { flex-wrap: wrap; font-size: 12px; color: var(--muted); gap: 6px 15px; margin: 14px 0 }
+.metrics span { gap: 5px }
+details { border: 1px solid var(--line); border-radius: 10px; margin: 9px 0; font-size: 13px }
+summary { color: #274968; font-weight: 600; padding: 10px 13px; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary svg:last-child { margin-left: auto }
+details[open] summary svg:last-child { transform: rotate(180deg) }
+summary b { background: #e9f0fc; color: var(--blue); padding: 2px 7px; border-radius: 5px; font-size: 12px }
+article { padding: 13px; border-top: 1px solid var(--line) }
+.source-label { color: var(--muted); margin-bottom: 6px }
+blockquote { margin: 10px 0; border-left: 3px solid var(--line); padding-left: 12px }
+ol { color: var(--muted); line-height: 1.8; margin: 0 10px 12px }
+.pending { color: var(--muted); margin-top: 12px }
+.pending span { background: #285caa; animation: pulse 1.3s infinite }
+@keyframes pulse { 50% { opacity: .25 } }
+@media (prefers-reduced-motion: reduce) { .pending span { animation: none } }
+.composer { padding: 14px clamp(20px, 4vw, 48px) 20px }
+.input { border-radius: 14px; border: 1px solid #c5d0df; display: flex; align-items: center; padding: 10px; gap: 10px; box-shadow: 0 3px 10px #142c4708 }
+.input:focus-within { border-color: var(--blue); box-shadow: 0 0 0 3px #d9e6fc }
+textarea { flex: 1; height: 50px; min-width: 0; resize: none; padding: 12px 8px; border: none; outline: none !important; background: transparent }
+.composer button { width: 44px; border-radius: 12px }
+.composer small { margin-top: 10px }
+@media (max-width: 760px) {
+  header { height: 64px; padding: 0 16px }
+  .product, .divider, .avatar, .scope-note, .composer small, .suggestions button svg:last-child { display: none }
+  .brand { font-size: 19px }
+  .logo { width: 32px; height: 32px }
+  .user { gap: 4px }
+  .user small { font-size: 11px }
+  .logout { margin: 0 }
+  .layout { display: flex; flex-direction: column; width: 100%; padding: 0; gap: 0 }
+  aside { width: 100%; padding: 12px 14px; background: transparent; border: none; box-shadow: none }
+  .suggestions { grid-template-columns: 1fr 1fr; margin: 6px 0 0 }
+  .suggestions button { background: white; padding: 10px; font-size: 13px }
+  .chat { flex: 1; border-radius: 0; border-inline: 0 }
+  .bar { padding: 8px 15px }
+  .history { padding: 16px }
+  .composer { padding: 10px 14px max(12px, env(safe-area-inset-bottom)) }
+  .input { padding: 6px }
+  textarea, input, select { font-size: 16px }
+  h1 { font-size: 24px }
+  .empty p { font-size: 14px }
+  .login-card { padding: 26px }
+  .response { gap: 9px }
+}
+@media (max-height: 580px) { .workspace aside { display: none } .empty .emblem { display: none } }

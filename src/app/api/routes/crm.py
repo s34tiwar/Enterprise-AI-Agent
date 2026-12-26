@@ -3,26 +3,17 @@
 from functools import lru_cache
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException, Query, status
+from fastapi import APIRouter, Depends, HTTPException, status
 
-from app.models.api import CollectionResponse
-from app.models.crm import CRMCase, Claim, Customer, UserRole
+from app.api.security import Audit, CurrentUser, Policy, RequestId, require_action
+
+from app.models.security import Permission
 from app.repositories.crm import CRMRepository
 
 router = APIRouter(
     prefix="/services/data/v1/sobjects",
     tags=["mock-salesforce"],
 )
-
-TenantId = Annotated[
-    str,
-    Query(min_length=1, description="Tenant that owns the requested records"),
-]
-Role = Annotated[
-    UserRole,
-    Query(description="Role used to filter authorized records"),
-]
-
 
 @lru_cache
 def get_crm_repository() -> CRMRepository:
@@ -32,79 +23,97 @@ def get_crm_repository() -> CRMRepository:
 Repository = Annotated[CRMRepository, Depends(get_crm_repository)]
 
 
-@router.get("/Customer__c", response_model=CollectionResponse[Customer])
+@router.get("/Customer__c")
 def list_customers(
-    tenant_id: TenantId,
-    role: Role,
+    user: CurrentUser,
+    request_id: RequestId,
+    policy: Policy,
+    audit: Audit,
     repository: Repository,
-) -> CollectionResponse[Customer]:
-    records = repository.list_customers(tenant_id, role)
-    return CollectionResponse[Customer](total_size=len(records), records=records)
+) -> dict[str, object]:
+    require_action(user=user, action=Permission.CRM_CUSTOMER_READ, request_id=request_id, policy=policy, audit=audit, resource_tenant_id=user.active_tenant_id)
+    records = repository.list_customers(user.active_tenant_id, user.active_role)
+    return {"total_size": len(records), "records": [policy.filter_crm_fields(record, user) for record in records]}
 
 
-@router.get("/Customer__c/{customer_id}", response_model=Customer)
+@router.get("/Customer__c/{customer_id}")
 def get_customer(
     customer_id: str,
-    tenant_id: TenantId,
-    role: Role,
+    user: CurrentUser,
+    request_id: RequestId,
+    policy: Policy,
+    audit: Audit,
     repository: Repository,
-) -> Customer:
-    customer = repository.get_customer(customer_id, tenant_id, role)
+) -> dict[str, object]:
+    require_action(user=user, action=Permission.CRM_CUSTOMER_READ, request_id=request_id, policy=policy, audit=audit, resource_tenant_id=user.active_tenant_id)
+    customer = repository.get_customer(customer_id, user.active_tenant_id, user.active_role)
     if customer is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="Customer record not found",
         )
-    return customer
+    return policy.filter_crm_fields(customer, user)
 
 
-@router.get("/Claim__c", response_model=CollectionResponse[Claim])
+@router.get("/Claim__c")
 def list_claims(
-    tenant_id: TenantId,
-    role: Role,
+    user: CurrentUser,
+    request_id: RequestId,
+    policy: Policy,
+    audit: Audit,
     repository: Repository,
-) -> CollectionResponse[Claim]:
-    records = repository.list_claims(tenant_id, role)
-    return CollectionResponse[Claim](total_size=len(records), records=records)
+) -> dict[str, object]:
+    require_action(user=user, action=Permission.CRM_CLAIM_READ, request_id=request_id, policy=policy, audit=audit, resource_tenant_id=user.active_tenant_id)
+    records = repository.list_claims(user.active_tenant_id, user.active_role)
+    return {"total_size": len(records), "records": [policy.filter_crm_fields(record, user) for record in records]}
 
 
-@router.get("/Claim__c/{claim_id}", response_model=Claim)
+@router.get("/Claim__c/{claim_id}")
 def get_claim(
     claim_id: str,
-    tenant_id: TenantId,
-    role: Role,
+    user: CurrentUser,
+    request_id: RequestId,
+    policy: Policy,
+    audit: Audit,
     repository: Repository,
-) -> Claim:
-    claim = repository.get_claim(claim_id, tenant_id, role)
+) -> dict[str, object]:
+    require_action(user=user, action=Permission.CRM_CLAIM_READ, request_id=request_id, policy=policy, audit=audit, resource_tenant_id=user.active_tenant_id)
+    claim = repository.get_claim(claim_id, user.active_tenant_id, user.active_role)
     if claim is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="Claim record not found",
         )
-    return claim
+    return policy.filter_crm_fields(claim, user)
 
 
-@router.get("/Case", response_model=CollectionResponse[CRMCase])
+@router.get("/Case")
 def list_cases(
-    tenant_id: TenantId,
-    role: Role,
+    user: CurrentUser,
+    request_id: RequestId,
+    policy: Policy,
+    audit: Audit,
     repository: Repository,
-) -> CollectionResponse[CRMCase]:
-    records = repository.list_cases(tenant_id, role)
-    return CollectionResponse[CRMCase](total_size=len(records), records=records)
+) -> dict[str, object]:
+    require_action(user=user, action=Permission.CRM_CASE_READ, request_id=request_id, policy=policy, audit=audit, resource_tenant_id=user.active_tenant_id)
+    records = repository.list_cases(user.active_tenant_id, user.active_role)
+    return {"total_size": len(records), "records": [policy.filter_crm_fields(record, user) for record in records]}
 
 
-@router.get("/Case/{case_id}", response_model=CRMCase)
+@router.get("/Case/{case_id}")
 def get_case(
     case_id: str,
-    tenant_id: TenantId,
-    role: Role,
+    user: CurrentUser,
+    request_id: RequestId,
+    policy: Policy,
+    audit: Audit,
     repository: Repository,
-) -> CRMCase:
-    case = repository.get_case(case_id, tenant_id, role)
+) -> dict[str, object]:
+    require_action(user=user, action=Permission.CRM_CASE_READ, request_id=request_id, policy=policy, audit=audit, resource_tenant_id=user.active_tenant_id)
+    case = repository.get_case(case_id, user.active_tenant_id, user.active_role)
     if case is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="Case record not found",
         )
-    return case
+    return policy.filter_crm_fields(case, user)

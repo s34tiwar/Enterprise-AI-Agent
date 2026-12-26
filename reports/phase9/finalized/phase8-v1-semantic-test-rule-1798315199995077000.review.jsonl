@@ -1,0 +1,2 @@
+{"case_id": "p8-conflicting-03", "repetition": 1, "findings": ["ambiguous_or_conflicting_case", "recall_at_3"], "automated_correct": true, "reviewer_correct": null}
+{"case_id": "p8-conflicting-06", "repetition": 1, "findings": ["ambiguous_or_conflicting_case", "recall_at_3"], "automated_correct": true, "reviewer_correct": null}

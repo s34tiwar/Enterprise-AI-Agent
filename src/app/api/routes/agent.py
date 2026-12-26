@@ -3,12 +3,14 @@
 from functools import lru_cache
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, Header, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, status
+
+from app.api.security import Audit, CurrentUser, Policy, RequestId, require_action
 
 from app.core.config import get_settings
 from app.models.api import AgentQueryRequest
-from app.models.crm import UserRole
 from app.models.llm import ToolAgentResponse
+from app.models.security import Permission
 from app.repositories.crm import CRMRepository
 from app.services.crm_agent import CRMToolAgent
 from app.services.ollama_client import (
@@ -20,12 +22,10 @@ from app.services.ollama_client import (
     LLMUnavailableError,
     create_ollama_client,
 )
+from app.services.rag_retrieval import DocumentRetrievalError
+from app.services.retrieval_runtime import get_authorized_document_retriever
 
 router = APIRouter(prefix="/api/v1/agent", tags=["agent"])
-
-TenantId = Annotated[str, Header(alias="X-Tenant-ID", min_length=1)]
-Role = Annotated[UserRole, Header(alias="X-User-Role")]
-
 
 @lru_cache
 def get_crm_agent() -> CRMToolAgent:
@@ -33,6 +33,7 @@ def get_crm_agent() -> CRMToolAgent:
     return CRMToolAgent(
         client=create_ollama_client(settings),
         repository=CRMRepository(),
+        knowledge_retriever=get_authorized_document_retriever(),
         settings=settings,
     )
 
@@ -43,15 +44,27 @@ Agent = Annotated[CRMToolAgent, Depends(get_crm_agent)]
 @router.post("/query", response_model=ToolAgentResponse)
 def query_agent(
     request: AgentQueryRequest,
-    tenant_id: TenantId,
-    role: Role,
+    user: CurrentUser,
+    request_id: RequestId,
+    policy: Policy,
+    audit: Audit,
     agent: Agent,
 ) -> ToolAgentResponse:
     try:
+        require_action(
+            user=user,
+            action=Permission.AGENT_QUERY,
+            request_id=request_id,
+            policy=policy,
+            audit=audit,
+            resource_tenant_id=user.active_tenant_id,
+        )
         return agent.answer(
             question=request.question,
-            tenant_id=tenant_id,
-            role=role,
+            tenant_id=user.active_tenant_id,
+            role=user.active_role,
+            identity_reference=user.user_id,
+            request_id=request_id,
         )
     except LLMTimeoutError as error:
         raise HTTPException(
@@ -67,6 +80,11 @@ def query_agent(
         raise HTTPException(
             status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
             detail="The model service is unavailable",
+        ) from error
+    except DocumentRetrievalError as error:
+        raise HTTPException(
+            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+            detail="Authorized document retrieval is unavailable",
         ) from error
     except (LLMRequestError, LLMInvalidResponseError, LLMMaxStepsError) as error:
         raise HTTPException(

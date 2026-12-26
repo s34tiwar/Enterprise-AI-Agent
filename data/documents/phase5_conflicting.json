@@ -1,0 +1,17 @@
+[
+  {
+    "document_id": "DOC-1004",
+    "tenant_id": "TENANT-001",
+    "title": "Legacy Missing Statement Escalation Memo",
+    "document_type": "knowledge_article",
+    "status": "active",
+    "content": "This legacy memo says a missing attending physician statement must be escalated after five business days, while the current disability-claims procedure says ten business days. The sources conflict, and this memo does not establish which deadline controls or whether it supersedes the current procedure.",
+    "source_uri": "kb://tenant-001/claims/disability/legacy-escalation-memo",
+    "version": "1.0",
+    "language": "en-CA",
+    "effective_at": "2025-01-01T00:00:00Z",
+    "updated_at": "2025-01-01T00:00:00Z",
+    "authorized_roles": ["claims_manager"],
+    "tags": ["disability", "legacy", "conflict"]
+  }
+]

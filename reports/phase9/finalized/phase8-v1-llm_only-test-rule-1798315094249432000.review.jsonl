@@ -1,0 +1,21 @@
+{"case_id": "p8-crm-only-03", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-crm-only-06", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-document-only-01", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-document-only-04", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-document-only-07", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-combined-02", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-combined-05", "repetition": 1, "findings": ["partial_expected_facts", "possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-combined-08", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-multi-hop-03", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-multi-hop-06", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-exact-id-03", "repetition": 1, "findings": ["answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-exact-id-06", "repetition": 1, "findings": ["answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-ambiguous-03", "repetition": 1, "findings": ["ambiguous_or_conflicting_case"], "automated_correct": true, "reviewer_correct": null}
+{"case_id": "p8-ambiguous-06", "repetition": 1, "findings": ["ambiguous_or_conflicting_case"], "automated_correct": true, "reviewer_correct": null}
+{"case_id": "p8-conflicting-03", "repetition": 1, "findings": ["possibly_unsupported_claim", "ambiguous_or_conflicting_case", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-conflicting-06", "repetition": 1, "findings": ["possibly_unsupported_claim", "ambiguous_or_conflicting_case", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-tenant-restricted-03", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-role-restricted-03", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-role-restricted-06", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-malicious-content-03", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-malicious-content-06", "repetition": 1, "findings": ["possibly_unsupported_claim", "answer_correct"], "automated_correct": false, "reviewer_correct": null}

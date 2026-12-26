@@ -25,3 +25,7 @@ htmlcov/
 .vscode/
 .idea/
 .DS_Store
+
+# Generated local ingestion artifacts
+data/chunks/
+data/qdrant/

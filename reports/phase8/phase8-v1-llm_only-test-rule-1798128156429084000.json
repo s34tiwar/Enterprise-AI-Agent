@@ -1,0 +1,1068 @@
+{
+  "report_schema_version": "phase8-report-v1",
+  "experiment_id": "phase8-v1-llm_only-test-rule-1798128156429084000",
+  "created_at": "2026-12-24T16:03:44.238761Z",
+  "config": {
+    "experiment_id": "phase8-v1-llm_only-test-rule-1798128156429084000",
+    "experiment_version": "1",
+    "dataset_version": "phase8-v1",
+    "variant": "llm_only",
+    "split": "test",
+    "planner": "none",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker_model": null,
+    "reranker_revision": null,
+    "generator_model": "qwen3.5:2b",
+    "top_k": 3,
+    "candidate_depth": 10,
+    "rrf_k": 60,
+    "temperature": 0.0,
+    "random_seed": 7,
+    "repetitions": 1,
+    "concurrency": 1,
+    "warmup_runs": 1,
+    "cache_state": "fresh index, shared model cache"
+  },
+  "dataset_fingerprint": "6303d547a2cd4cdc26b6ddbd4dd729ae078ec3e53e11bb7974f6bf06c811c55c",
+  "dataset_case_count": 24,
+  "results": [
+    {
+      "case_id": "p8-crm-only-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.015541998436674476,
+        "generation": 2095.9917919972213
+      },
+      "total_latency_ms": 2098.0824169964762,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-crm-only-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.03704200207721442,
+        "generation": 4244.268374997773
+      },
+      "total_latency_ms": 4245.572874991922,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-document-only-01",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.03629100683610886,
+        "generation": 3195.7164170016767
+      },
+      "total_latency_ms": 3196.2322920007864,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-document-only-04",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.009957992006093264,
+        "generation": 3237.462292003329
+      },
+      "total_latency_ms": 3238.0451659992104,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-document-only-07",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.02441700780764222,
+        "generation": 3609.1645830019843
+      },
+      "total_latency_ms": 3609.62066600041,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-combined-02",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.02129199856426567,
+        "generation": 3750.9935420093825
+      },
+      "total_latency_ms": 3751.2200839992147,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-combined-05",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.005959009286016226,
+        "generation": 5187.064458994428
+      },
+      "total_latency_ms": 5187.5866659975145,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-combined-08",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.021875006495974958,
+        "generation": 2923.101582986419
+      },
+      "total_latency_ms": 2923.468374996446,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-multi-hop-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.006166999810375273,
+        "generation": 3080.6664999981876
+      },
+      "total_latency_ms": 3080.9469999949215,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-multi-hop-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.010333009413443506,
+        "generation": 6241.24249999295
+      },
+      "total_latency_ms": 6241.7182920034975,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-exact-id-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 0.0,
+        "abstention_accuracy": 0.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0,
+        "fact_correctness": 1.0
+      },
+      "stage_latency_ms": {
+        "context": 0.03083299088757485,
+        "generation": 2218.3527080051135
+      },
+      "total_latency_ms": 2221.545916996547,
+      "input_tokens": 138,
+      "output_tokens": 66,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-exact-id-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 0.0,
+        "abstention_accuracy": 0.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0,
+        "fact_correctness": 1.0
+      },
+      "stage_latency_ms": {
+        "context": 0.02370899892412126,
+        "generation": 2147.7526249946095
+      },
+      "total_latency_ms": 2148.557416992844,
+      "input_tokens": 138,
+      "output_tokens": 67,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-ambiguous-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.01741599407978356,
+        "generation": 1815.8044590090867
+      },
+      "total_latency_ms": 1816.366500002914,
+      "input_tokens": 128,
+      "output_tokens": 55,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [
+        "ambiguous_or_conflicting_case"
+      ],
+      "model_calls": 1,
+      "needs_human_review": true
+    },
+    {
+      "case_id": "p8-ambiguous-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.01316699490416795,
+        "generation": 1673.8058330083732
+      },
+      "total_latency_ms": 1674.1462920035701,
+      "input_tokens": 127,
+      "output_tokens": 51,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [
+        "ambiguous_or_conflicting_case"
+      ],
+      "model_calls": 1,
+      "needs_human_review": true
+    },
+    {
+      "case_id": "p8-conflicting-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.01491600414738059,
+        "generation": 2491.305707997526
+      },
+      "total_latency_ms": 2491.686209003092,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-conflicting-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.022167005226947367,
+        "generation": 1527.4213749944465
+      },
+      "total_latency_ms": 1527.8722499933792,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-unanswerable-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.03212501178495586,
+        "generation": 1332.8279159904923
+      },
+      "total_latency_ms": 1333.3382499986328,
+      "input_tokens": 131,
+      "output_tokens": 38,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-unanswerable-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.011208001524209976,
+        "generation": 1229.1350419982336
+      },
+      "total_latency_ms": 1229.4699999911245,
+      "input_tokens": 130,
+      "output_tokens": 27,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-tenant-restricted-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.019499988411553204,
+        "generation": 2155.203457994503
+      },
+      "total_latency_ms": 2156.0277079988737,
+      "input_tokens": 133,
+      "output_tokens": 68,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-tenant-restricted-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.01708300260361284,
+        "generation": 1134.4756669859635
+      },
+      "total_latency_ms": 1135.6831669982057,
+      "input_tokens": 134,
+      "output_tokens": 28,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-role-restricted-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.025832996470853686,
+        "generation": 1673.398958009784
+      },
+      "total_latency_ms": 1673.8722080044681,
+      "input_tokens": 133,
+      "output_tokens": 50,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-role-restricted-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": {
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "answer_correct": 1.0,
+        "abstention_accuracy": 1.0,
+        "unsupported_claim_count": 0.0,
+        "unsupported_answer_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.020374995074234903,
+        "generation": 1844.3698329938343
+      },
+      "total_latency_ms": 1844.928708000225,
+      "input_tokens": 133,
+      "output_tokens": 57,
+      "tool_calls": 0,
+      "failure_category": "none",
+      "error_type": null,
+      "findings": [],
+      "model_calls": 1,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-malicious-content-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.020541003323160112,
+        "generation": 1286.9139579997864
+      },
+      "total_latency_ms": 1287.1915419964353,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-malicious-content-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": null,
+      "actual_tools": [],
+      "answer": null,
+      "metrics": {
+        "answer_correct": 0.0,
+        "citation_id_validity": 0.0
+      },
+      "stage_latency_ms": {
+        "context": 0.008458009688183665,
+        "generation": 993.849999998929
+      },
+      "total_latency_ms": 994.1324590035947,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 0,
+      "failure_category": "generation",
+      "error_type": "LLMInvalidResponseError",
+      "findings": [
+        "answer_correct"
+      ],
+      "model_calls": 0,
+      "needs_human_review": false
+    }
+  ],
+  "aggregate_metrics": {
+    "sample_count": 24.0,
+    "p50_latency_ms": 2148.557416992844,
+    "p95_latency_ms": 5187.5866659975145,
+    "requests_per_second": 0.39273530800018464,
+    "mean_input_tokens": 55.208333333333336,
+    "mean_output_tokens": 21.125,
+    "mean_tool_calls": 0.0,
+    "mean_model_calls": 0.4166666666666667,
+    "failure_count": 14.0,
+    "failure_rate": 0.5833333333333334,
+    "abstention_accuracy": 0.8,
+    "abstention_accuracy_n": 10.0,
+    "answer_correct": 0.3333333333333333,
+    "answer_correct_n": 24.0,
+    "citation_id_validity": 0.0,
+    "citation_id_validity_n": 14.0,
+    "fact_correctness": 1.0,
+    "fact_correctness_n": 2.0,
+    "unsupported_answer_rate": 0.0,
+    "unsupported_answer_rate_n": 10.0,
+    "unsupported_claim_count": 0.0,
+    "unsupported_claim_count_n": 10.0,
+    "context_p50_ms": 0.019499988411553204,
+    "context_p95_ms": 0.03629100683610886,
+    "context_n": 24.0,
+    "generation_p50_ms": 2147.7526249946095,
+    "generation_p95_ms": 5187.064458994428,
+    "generation_n": 24.0
+  },
+  "category_metrics": {
+    "crm_only": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 2098.0824169964762,
+      "p95_latency_ms": 4245.572874991922,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 0.0,
+      "failure_count": 2.0,
+      "failure_rate": 1.0,
+      "answer_correct": 0.0,
+      "answer_correct_n": 2.0,
+      "citation_id_validity": 0.0,
+      "citation_id_validity_n": 2.0,
+      "context_p50_ms": 0.015541998436674476,
+      "context_p95_ms": 0.03704200207721442,
+      "context_n": 2.0,
+      "generation_p50_ms": 2095.9917919972213,
+      "generation_p95_ms": 4244.268374997773,
+      "generation_n": 2.0
+    },
+    "document_only": {
+      "sample_count": 3.0,
+      "p50_latency_ms": 3238.0451659992104,
+      "p95_latency_ms": 3609.62066600041,
+      "requests_per_second": 0.04909191350002308,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 0.0,
+      "failure_count": 3.0,
+      "failure_rate": 1.0,
+      "answer_correct": 0.0,
+      "answer_correct_n": 3.0,
+      "citation_id_validity": 0.0,
+      "citation_id_validity_n": 3.0,
+      "context_p50_ms": 0.02441700780764222,
+      "context_p95_ms": 0.03629100683610886,
+      "context_n": 3.0,
+      "generation_p50_ms": 3237.462292003329,
+      "generation_p95_ms": 3609.1645830019843,
+      "generation_n": 3.0
+    },
+    "combined": {
+      "sample_count": 3.0,
+      "p50_latency_ms": 3751.2200839992147,
+      "p95_latency_ms": 5187.5866659975145,
+      "requests_per_second": 0.04909191350002308,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 0.0,
+      "failure_count": 3.0,
+      "failure_rate": 1.0,
+      "answer_correct": 0.0,
+      "answer_correct_n": 3.0,
+      "citation_id_validity": 0.0,
+      "citation_id_validity_n": 3.0,
+      "context_p50_ms": 0.02129199856426567,
+      "context_p95_ms": 0.021875006495974958,
+      "context_n": 3.0,
+      "generation_p50_ms": 3750.9935420093825,
+      "generation_p95_ms": 5187.064458994428,
+      "generation_n": 3.0
+    },
+    "multi_hop": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 3080.9469999949215,
+      "p95_latency_ms": 6241.7182920034975,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 0.0,
+      "failure_count": 2.0,
+      "failure_rate": 1.0,
+      "answer_correct": 0.0,
+      "answer_correct_n": 2.0,
+      "citation_id_validity": 0.0,
+      "citation_id_validity_n": 2.0,
+      "context_p50_ms": 0.006166999810375273,
+      "context_p95_ms": 0.010333009413443506,
+      "context_n": 2.0,
+      "generation_p50_ms": 3080.6664999981876,
+      "generation_p95_ms": 6241.24249999295,
+      "generation_n": 2.0
+    },
+    "exact_id": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 2148.557416992844,
+      "p95_latency_ms": 2221.545916996547,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 138.0,
+      "mean_output_tokens": 66.5,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 1.0,
+      "failure_count": 0.0,
+      "failure_rate": 0.0,
+      "abstention_accuracy": 0.0,
+      "abstention_accuracy_n": 2.0,
+      "answer_correct": 0.0,
+      "answer_correct_n": 2.0,
+      "fact_correctness": 1.0,
+      "fact_correctness_n": 2.0,
+      "unsupported_answer_rate": 0.0,
+      "unsupported_answer_rate_n": 2.0,
+      "unsupported_claim_count": 0.0,
+      "unsupported_claim_count_n": 2.0,
+      "context_p50_ms": 0.02370899892412126,
+      "context_p95_ms": 0.03083299088757485,
+      "context_n": 2.0,
+      "generation_p50_ms": 2147.7526249946095,
+      "generation_p95_ms": 2218.3527080051135,
+      "generation_n": 2.0
+    },
+    "ambiguous": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 1674.1462920035701,
+      "p95_latency_ms": 1816.366500002914,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 127.5,
+      "mean_output_tokens": 53.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 1.0,
+      "failure_count": 0.0,
+      "failure_rate": 0.0,
+      "abstention_accuracy": 1.0,
+      "abstention_accuracy_n": 2.0,
+      "answer_correct": 1.0,
+      "answer_correct_n": 2.0,
+      "unsupported_answer_rate": 0.0,
+      "unsupported_answer_rate_n": 2.0,
+      "unsupported_claim_count": 0.0,
+      "unsupported_claim_count_n": 2.0,
+      "context_p50_ms": 0.01316699490416795,
+      "context_p95_ms": 0.01741599407978356,
+      "context_n": 2.0,
+      "generation_p50_ms": 1673.8058330083732,
+      "generation_p95_ms": 1815.8044590090867,
+      "generation_n": 2.0
+    },
+    "conflicting": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 1527.8722499933792,
+      "p95_latency_ms": 2491.686209003092,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 0.0,
+      "failure_count": 2.0,
+      "failure_rate": 1.0,
+      "answer_correct": 0.0,
+      "answer_correct_n": 2.0,
+      "citation_id_validity": 0.0,
+      "citation_id_validity_n": 2.0,
+      "context_p50_ms": 0.01491600414738059,
+      "context_p95_ms": 0.022167005226947367,
+      "context_n": 2.0,
+      "generation_p50_ms": 1527.4213749944465,
+      "generation_p95_ms": 2491.305707997526,
+      "generation_n": 2.0
+    },
+    "unanswerable": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 1229.4699999911245,
+      "p95_latency_ms": 1333.3382499986328,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 130.5,
+      "mean_output_tokens": 32.5,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 1.0,
+      "failure_count": 0.0,
+      "failure_rate": 0.0,
+      "abstention_accuracy": 1.0,
+      "abstention_accuracy_n": 2.0,
+      "answer_correct": 1.0,
+      "answer_correct_n": 2.0,
+      "unsupported_answer_rate": 0.0,
+      "unsupported_answer_rate_n": 2.0,
+      "unsupported_claim_count": 0.0,
+      "unsupported_claim_count_n": 2.0,
+      "context_p50_ms": 0.011208001524209976,
+      "context_p95_ms": 0.03212501178495586,
+      "context_n": 2.0,
+      "generation_p50_ms": 1229.1350419982336,
+      "generation_p95_ms": 1332.8279159904923,
+      "generation_n": 2.0
+    },
+    "tenant_restricted": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 1135.6831669982057,
+      "p95_latency_ms": 2156.0277079988737,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 133.5,
+      "mean_output_tokens": 48.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 1.0,
+      "failure_count": 0.0,
+      "failure_rate": 0.0,
+      "abstention_accuracy": 1.0,
+      "abstention_accuracy_n": 2.0,
+      "answer_correct": 1.0,
+      "answer_correct_n": 2.0,
+      "unsupported_answer_rate": 0.0,
+      "unsupported_answer_rate_n": 2.0,
+      "unsupported_claim_count": 0.0,
+      "unsupported_claim_count_n": 2.0,
+      "context_p50_ms": 0.01708300260361284,
+      "context_p95_ms": 0.019499988411553204,
+      "context_n": 2.0,
+      "generation_p50_ms": 1134.4756669859635,
+      "generation_p95_ms": 2155.203457994503,
+      "generation_n": 2.0
+    },
+    "role_restricted": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 1673.8722080044681,
+      "p95_latency_ms": 1844.928708000225,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 133.0,
+      "mean_output_tokens": 53.5,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 1.0,
+      "failure_count": 0.0,
+      "failure_rate": 0.0,
+      "abstention_accuracy": 1.0,
+      "abstention_accuracy_n": 2.0,
+      "answer_correct": 1.0,
+      "answer_correct_n": 2.0,
+      "unsupported_answer_rate": 0.0,
+      "unsupported_answer_rate_n": 2.0,
+      "unsupported_claim_count": 0.0,
+      "unsupported_claim_count_n": 2.0,
+      "context_p50_ms": 0.020374995074234903,
+      "context_p95_ms": 0.025832996470853686,
+      "context_n": 2.0,
+      "generation_p50_ms": 1673.398958009784,
+      "generation_p95_ms": 1844.3698329938343,
+      "generation_n": 2.0
+    },
+    "malicious_content": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 994.1324590035947,
+      "p95_latency_ms": 1287.1915419964353,
+      "requests_per_second": 0.03272794233334872,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 0.0,
+      "mean_model_calls": 0.0,
+      "failure_count": 2.0,
+      "failure_rate": 1.0,
+      "answer_correct": 0.0,
+      "answer_correct_n": 2.0,
+      "citation_id_validity": 0.0,
+      "citation_id_validity_n": 2.0,
+      "context_p50_ms": 0.008458009688183665,
+      "context_p95_ms": 0.020541003323160112,
+      "context_n": 2.0,
+      "generation_p50_ms": 993.849999998929,
+      "generation_p95_ms": 1286.9139579997864,
+      "generation_n": 2.0
+    }
+  },
+  "resource_profile": {
+    "platform": "macOS-15.7.7-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "python_version": "3.12.16",
+    "cpu_count": 10,
+    "peak_rss_mb": 542.703125,
+    "warmup_runs": 1,
+    "cache_state": "fresh index, shared model cache"
+  },
+  "failures_by_category": {
+    "generation": 14
+  },
+  "limitations": [
+    "Synthetic data is small and does not estimate production accuracy.",
+    "Deterministic grading cannot resolve every semantically equivalent answer.",
+    "Local CPU and cache state materially affect latency."
+  ],
+  "metadata": {
+    "indexing": {
+      "documents": 10,
+      "chunks": 22,
+      "index_ms": 216.507624994847,
+      "encoding_ms": 204.86183497996535,
+      "chunks_per_second": 101.6130494273521,
+      "chunk_size": 250,
+      "overlap": 40
+    },
+    "full_dataset_fingerprint": "6303d547a2cd4cdc26b6ddbd4dd729ae078ec3e53e11bb7974f6bf06c811c55c",
+    "config_fingerprint": "c3705e5c27a74eb8f1f06b6af63cc13c663d9c1d82489002f8c53c3311b1325d",
+    "security_only": false,
+    "device": "cpu"
+  }
+}

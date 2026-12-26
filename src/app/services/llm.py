@@ -41,6 +41,7 @@ class OllamaLLMService:
                 {"role": "user", "content": user_prompt},
             ],
             stream=False,
+            keep_alive=self.settings.ollama_keep_alive,
             think=False,
             options={
                 "temperature": self.settings.llm_temperature,
@@ -79,6 +80,7 @@ class OllamaLLMService:
                 {"role": "user", "content": f"{user_prompt}\n\n{schema_instruction}"},
             ],
             format=schema,
+            keep_alive=self.settings.ollama_keep_alive,
             stream=False,
             think=False,
             options={
@@ -86,6 +88,10 @@ class OllamaLLMService:
                 "num_ctx": self.settings.llm_context_window,
                 "num_predict": self.settings.llm_max_output_tokens,
             },
+        )
+        metrics = build_ollama_metrics(
+            [response], fallback_model=self.settings.ollama_model,
+            response_latency_ms=(time.perf_counter() - started_at) * 1000,
         )
         try:
             data = response_model.model_validate_json(response.message.content or "")
@@ -96,9 +102,5 @@ class OllamaLLMService:
 
         return StructuredLLMResponse[response_model](
             data=data,
-            metrics=build_ollama_metrics(
-                [response],
-                fallback_model=self.settings.ollama_model,
-                response_latency_ms=(time.perf_counter() - started_at) * 1000,
-            ),
+            metrics=metrics,
         )

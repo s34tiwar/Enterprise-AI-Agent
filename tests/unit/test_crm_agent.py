@@ -11,7 +11,10 @@ from app.services.crm_agent import (
     CRMToolAgent,
     CRMToolExecutor,
     GET_CLAIM_TOOL,
+    SEARCH_KNOWLEDGE_TOOL,
 )
+from app.models.retrieval import SemanticSearchResult
+from app.services.rag_retrieval import RetrievalOutcome
 from app.services.ollama_client import LLMMaxStepsError
 
 
@@ -46,9 +49,8 @@ def test_executor_hides_cross_tenant_and_unauthorized_claims() -> None:
         role=UserRole.CUSTOMER_SERVICE,
     )
 
-    expected = {"error": "Record not found or not authorized"}
-    assert json.loads(cross_tenant.content) == expected
-    assert json.loads(unauthorized.content) == expected
+    assert json.loads(cross_tenant.content) == {"error": "Record not found or not authorized"}
+    assert json.loads(unauthorized.content) == {"error": "Tool is not allowed or authorized"}
     assert cross_tenant.evidence_ids == []
     assert unauthorized.evidence_ids == []
 
@@ -91,8 +93,52 @@ def test_executor_rejects_unknown_tools_and_invalid_arguments() -> None:
         role=UserRole.CLAIMS_MANAGER,
     )
 
-    assert json.loads(unknown.content) == {"error": "Tool is not allowed"}
+    assert json.loads(unknown.content) == {"error": "Tool is not allowed or authorized"}
     assert json.loads(invalid.content) == {"error": "Invalid tool arguments"}
+
+
+class FakeKnowledgeRetriever:
+    def __init__(self) -> None:
+        self.context = None
+
+    def retrieve(self, question: str, *, context: object, top_k: int) -> RetrievalOutcome:
+        self.context = context
+        return RetrievalOutcome(
+            results=[
+                SemanticSearchResult(
+                    score=0.9,
+                    chunk_id="chunk-policy",
+                    source_document_id="DOC-1001",
+                    source_title="Claims Procedure",
+                    source_uri="kb://tenant-001/claims",
+                    content="Send a reminder within three business days.",
+                    tenant_id="TENANT-001",
+                    version="1",
+                    chunk_index=0,
+                )
+            ][:top_k],
+            duration_ms=1,
+        )
+
+
+def test_executor_searches_knowledge_with_verified_identity() -> None:
+    retriever = FakeKnowledgeRetriever()
+    executor = CRMToolExecutor(CRMRepository(), retriever)  # type: ignore[arg-type]
+
+    result = executor.execute(
+        tool_name="search_knowledge",
+        arguments={"query": "What is the reminder procedure?", "top_k": 2},
+        tenant_id="TENANT-001",
+        role=UserRole.CLAIMS_MANAGER,
+    )
+
+    assert result.evidence_ids == ["chunk-policy"]
+    assert json.loads(result.content)["evidence"][0]["document_id"] == "DOC-1001"
+    assert getattr(retriever.context, "tenant_id") == "TENANT-001"
+    assert SEARCH_KNOWLEDGE_TOOL in CRM_TOOLS
+    properties = SEARCH_KNOWLEDGE_TOOL["function"]["parameters"]["properties"]
+    assert "tenant_id" not in properties
+    assert "role" not in properties
 
 
 class FakeToolClient:
@@ -172,6 +218,60 @@ class AlwaysCallsToolClient:
             eval_count=2,
             total_duration=10_000_000,
         )
+
+
+class CRMAndKnowledgeClient:
+    def __init__(self) -> None:
+        self.calls = 0
+
+    def chat(self, **kwargs: object) -> SimpleNamespace:
+        self.calls += 1
+        if self.calls == 1:
+            tool_calls = [
+                SimpleNamespace(
+                    function=SimpleNamespace(
+                        name="get_claim",
+                        arguments={"claim_id": "CLM-1001"},
+                    )
+                ),
+                SimpleNamespace(
+                    function=SimpleNamespace(
+                        name="search_knowledge",
+                        arguments={"query": "missing physician statement"},
+                    )
+                ),
+            ]
+            message = SimpleNamespace(content="", tool_calls=tool_calls)
+        else:
+            message = SimpleNamespace(
+                content="The claim and procedure both indicate missing information.",
+                tool_calls=None,
+            )
+        return SimpleNamespace(
+            message=message,
+            prompt_eval_count=10,
+            eval_count=5,
+            total_duration=1_000_000,
+        )
+
+
+def test_agent_supports_question_requiring_crm_and_policy_evidence() -> None:
+    agent = CRMToolAgent(
+        client=CRMAndKnowledgeClient(),
+        repository=CRMRepository(),
+        knowledge_retriever=FakeKnowledgeRetriever(),  # type: ignore[arg-type]
+        settings=Settings(_env_file=None),
+    )
+
+    result = agent.answer(
+        question="Why is CLM-1001 delayed and what is the procedure?",
+        tenant_id="TENANT-001",
+        role=UserRole.CLAIMS_MANAGER,
+    )
+
+    assert result.tool_names == ["get_claim", "search_knowledge"]
+    assert result.evidence_ids == ["CLM-1001", "chunk-policy"]
+    assert result.metrics.model_calls == 2
 
 
 def test_agent_stops_after_configured_maximum_steps() -> None:

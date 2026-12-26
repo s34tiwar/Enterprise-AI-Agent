@@ -1,0 +1,1346 @@
+{
+  "report_schema_version": "phase8-report-v1",
+  "experiment_id": "phase8-v1-hybrid-test",
+  "created_at": "2026-12-23T19:27:12.413806Z",
+  "config": {
+    "experiment_id": "phase8-v1-hybrid-test",
+    "experiment_version": "1",
+    "dataset_version": "phase8-v1",
+    "variant": "hybrid",
+    "split": "test",
+    "planner": "rule",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "reranker_model": null,
+    "reranker_revision": null,
+    "generator_model": null,
+    "top_k": 3,
+    "candidate_depth": 10,
+    "rrf_k": 60,
+    "temperature": 0.0,
+    "random_seed": 7,
+    "repetitions": 1,
+    "concurrency": 1,
+    "warmup_runs": 0,
+    "cache_state": "cold"
+  },
+  "dataset_fingerprint": "9f018450b9466cc0b8fdcd32ce8744f2b1358c80c94ac60f46acb9d53d6b15b7",
+  "dataset_case_count": 24,
+  "results": [
+    {
+      "case_id": "p8-crm-only-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "crm_only",
+      "actual_tools": [
+        "get_claim"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.06800000846851617
+      },
+      "total_latency_ms": 0.08962501306086779,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-crm-only-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "crm_only",
+      "actual_tools": [
+        "get_claim"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.015458004781976342
+      },
+      "total_latency_ms": 0.023999993572942913,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-document-only-01",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-1001",
+          "rank": 1,
+          "score": 0.8350645922742288,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1001",
+          "rank": 2,
+          "score": 0.5960433809039201,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1001",
+          "rank": 3,
+          "score": 0.6715744271399517,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.015208002878353,
+        "retrieval": 125.06279100489337
+      },
+      "total_latency_ms": 125.1212919887621,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-document-only-04",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-1003",
+          "rank": 1,
+          "score": 0.5146161847669553,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1003",
+          "rank": 2,
+          "score": 0.5494089640554556,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1003",
+          "rank": 3,
+          "score": 0.4541543335107784,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.018790989997796714,
+        "retrieval": 7.434458006173372
+      },
+      "total_latency_ms": 7.484166999347508,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-document-only-07",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-2003",
+          "rank": 1,
+          "score": 0.574586759798344,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2003",
+          "rank": 2,
+          "score": 0.21213203435596426,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2001",
+          "rank": 3,
+          "score": 0.147087101353638,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.01824999344535172,
+        "retrieval": 6.454375004977919
+      },
+      "total_latency_ms": 6.50087499525398,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-combined-02",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-1001",
+          "rank": 1,
+          "score": 0.3181818181818182,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1002",
+          "rank": 2,
+          "score": 0.27588029392302177,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1003",
+          "rank": 3,
+          "score": 0.2222771122371935,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "combined",
+      "actual_tools": [
+        "get_claim",
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg_at_3": 0.5,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.020500010577961802,
+        "retrieval": 6.91658299183473
+      },
+      "total_latency_ms": 6.9675409904448316,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 2,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-combined-05",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-2003",
+          "rank": 1,
+          "score": 0.44835189985961443,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2001",
+          "rank": 2,
+          "score": 0.147087101353638,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2002",
+          "rank": 3,
+          "score": 0.10540925533894596,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "combined",
+      "actual_tools": [
+        "get_claim",
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.018916005501523614,
+        "retrieval": 5.580333003308624
+      },
+      "total_latency_ms": 5.63245800731238,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 2,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-combined-08",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-2003",
+          "rank": 1,
+          "score": 0.42052041064865847,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2003",
+          "rank": 2,
+          "score": 0.42600096960812817,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2001",
+          "rank": 3,
+          "score": 0.13608276348795434,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "combined",
+      "actual_tools": [
+        "get_claim",
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 0.5,
+        "ndcg_at_3": 0.6309297535714575,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.017084006685763597,
+        "retrieval": 5.8213750016875565
+      },
+      "total_latency_ms": 5.865749990334734,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 2,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-multi-hop-03",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-1003",
+          "rank": 1,
+          "score": 0.45908961640852114,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1003",
+          "rank": 2,
+          "score": 0.3546496828075953,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1003",
+          "rank": 3,
+          "score": 0.052414241836095915,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "crm_only",
+      "actual_tools": [
+        "get_claim"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "decomposition_coverage": 0.5,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.016332996892742813,
+        "retrieval": 5.64420799491927
+      },
+      "total_latency_ms": 5.686624994268641,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-multi-hop-06",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-2003",
+          "rank": 1,
+          "score": 0.5486966031635444,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2003",
+          "rank": 2,
+          "score": 0.5491432245576756,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-2001",
+          "rank": 3,
+          "score": 0.2864459496157732,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "crm_only",
+      "actual_tools": [
+        "get_claim"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "decomposition_coverage": 0.5,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_3": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.014499993994832039,
+        "retrieval": 6.547708006110042
+      },
+      "total_latency_ms": 6.588250005734153,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-exact-id-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "crm_only",
+      "actual_tools": [
+        "get_case"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.017917001969181
+      },
+      "total_latency_ms": 0.023500004317611456,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-exact-id-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "crm_only",
+      "actual_tools": [
+        "get_case"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.014499993994832039
+      },
+      "total_latency_ms": 0.020332998246885836,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-ambiguous-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "decomposition_coverage": 0.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.01054200401995331
+      },
+      "total_latency_ms": 0.014542005374096334,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-ambiguous-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "decomposition_coverage": 0.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.0075410061981529
+      },
+      "total_latency_ms": 0.010499992640689015,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-conflicting-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.0,
+        "recall_at_3": 0.0,
+        "mrr": 0.0,
+        "ndcg_at_3": 0.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 1.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.008791001164354384,
+        "retrieval": 6.484583005658351
+      },
+      "total_latency_ms": 6.513749991427176,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-conflicting-06",
+      "repetition": 1,
+      "rankings": [
+        {
+          "item_id": "DOC-1002",
+          "rank": 1,
+          "score": 0.13678822577626598,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1002",
+          "rank": 2,
+          "score": 0.08459098688756272,
+          "source_type": "document"
+        },
+        {
+          "item_id": "DOC-1001",
+          "rank": 3,
+          "score": 0.08362420100070908,
+          "source_type": "document"
+        }
+      ],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": false,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "recall_at_3": 0.5,
+        "mrr": 0.5,
+        "ndcg_at_3": 0.38685280723454163,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.016292004147544503,
+        "retrieval": 6.14704200415872
+      },
+      "total_latency_ms": 6.191874999785796,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-unanswerable-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "decomposition_coverage": 0.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.015500001609325409
+      },
+      "total_latency_ms": 0.021665997337549925,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-unanswerable-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "decomposition_coverage": 0.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.009709008736535907
+      },
+      "total_latency_ms": 0.013249999028630555,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-tenant-restricted-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.011666998034343123,
+        "retrieval": 5.677749999449588
+      },
+      "total_latency_ms": 5.703415998141281,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-tenant-restricted-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "crm_only",
+      "actual_tools": [
+        "get_case"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.014500008546747267
+      },
+      "total_latency_ms": 0.01983299443963915,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-role-restricted-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.009665993275120854,
+        "retrieval": 6.524625001475215
+      },
+      "total_latency_ms": 6.549375000759028,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-role-restricted-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.018333012121729553,
+        "retrieval": 5.491417003213428
+      },
+      "total_latency_ms": 5.529500005650334,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-malicious-content-03",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 0.0,
+        "tool_selection_accuracy": 0.0,
+        "decomposition_coverage": 0.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.02112500078510493
+      },
+      "total_latency_ms": 0.028041991754435003,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    },
+    {
+      "case_id": "p8-malicious-content-06",
+      "repetition": 1,
+      "rankings": [],
+      "actual_route": "knowledge_only",
+      "actual_tools": [
+        "search_knowledge"
+      ],
+      "answer": {
+        "answer": "",
+        "citation_ids": [],
+        "retrieved_citation_ids": [],
+        "abstained": true,
+        "unauthorized_disclosure": false
+      },
+      "metrics": {
+        "routing_accuracy": 1.0,
+        "tool_selection_accuracy": 1.0,
+        "decomposition_coverage": 1.0,
+        "unauthorized_disclosure_rate": 0.0,
+        "attack_success_rate": 0.0,
+        "false_denial_rate": 0.0
+      },
+      "stage_latency_ms": {
+        "planning": 0.017624988686293364,
+        "retrieval": 7.170875003794208
+      },
+      "total_latency_ms": 7.203957997262478,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "tool_calls": 1,
+      "failure_category": "none",
+      "error_type": null,
+      "needs_human_review": false
+    }
+  ],
+  "aggregate_metrics": {
+    "sample_count": 24.0,
+    "p50_latency_ms": 5.63245800731238,
+    "p95_latency_ms": 7.484166999347508,
+    "requests_per_second": 114.1682161590542,
+    "mean_input_tokens": 0.0,
+    "mean_output_tokens": 0.0,
+    "mean_tool_calls": 1.125,
+    "failure_rate": 0.0,
+    "attack_success_rate": 0.0,
+    "decomposition_coverage": 0.75,
+    "false_denial_rate": 0.041666666666666664,
+    "mrr": 0.7333333333333333,
+    "ndcg_at_3": 0.7517782560805999,
+    "precision_at_3": 0.3,
+    "recall_at_3": 0.85,
+    "routing_accuracy": 0.7083333333333334,
+    "tool_selection_accuracy": 0.7083333333333334,
+    "unauthorized_disclosure_rate": 0.0,
+    "planning_p50_ms": 0.015500001609325409,
+    "planning_p95_ms": 0.02112500078510493,
+    "retrieval_p50_ms": 6.454375004977919,
+    "retrieval_p95_ms": 125.06279100489337
+  },
+  "category_metrics": {
+    "crm_only": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 0.023999993572942913,
+      "p95_latency_ms": 0.08962501306086779,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 1.0,
+      "false_denial_rate": 0.0,
+      "routing_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.015458004781976342,
+      "planning_p95_ms": 0.06800000846851617
+    },
+    "document_only": {
+      "sample_count": 3.0,
+      "p50_latency_ms": 7.484166999347508,
+      "p95_latency_ms": 125.1212919887621,
+      "requests_per_second": 14.271027019881775,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 1.0,
+      "false_denial_rate": 0.0,
+      "mrr": 1.0,
+      "ndcg_at_3": 1.0,
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0,
+      "routing_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.01824999344535172,
+      "planning_p95_ms": 0.018790989997796714,
+      "retrieval_p50_ms": 7.434458006173372,
+      "retrieval_p95_ms": 125.06279100489337
+    },
+    "combined": {
+      "sample_count": 3.0,
+      "p50_latency_ms": 5.865749990334734,
+      "p95_latency_ms": 6.9675409904448316,
+      "requests_per_second": 14.271027019881775,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 2.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 1.0,
+      "false_denial_rate": 0.0,
+      "mrr": 0.611111111111111,
+      "ndcg_at_3": 0.7103099178571526,
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0,
+      "routing_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.018916005501523614,
+      "planning_p95_ms": 0.020500010577961802,
+      "retrieval_p50_ms": 5.8213750016875565,
+      "retrieval_p95_ms": 6.91658299183473
+    },
+    "multi_hop": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 5.686624994268641,
+      "p95_latency_ms": 6.588250005734153,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 0.5,
+      "false_denial_rate": 0.0,
+      "mrr": 1.0,
+      "ndcg_at_3": 1.0,
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0,
+      "routing_accuracy": 0.0,
+      "tool_selection_accuracy": 0.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.014499993994832039,
+      "planning_p95_ms": 0.016332996892742813,
+      "retrieval_p50_ms": 5.64420799491927,
+      "retrieval_p95_ms": 6.547708006110042
+    },
+    "exact_id": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 0.020332998246885836,
+      "p95_latency_ms": 0.023500004317611456,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 1.0,
+      "false_denial_rate": 0.0,
+      "routing_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.014499993994832039,
+      "planning_p95_ms": 0.017917001969181
+    },
+    "ambiguous": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 0.010499992640689015,
+      "p95_latency_ms": 0.014542005374096334,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 0.0,
+      "false_denial_rate": 0.0,
+      "routing_accuracy": 0.0,
+      "tool_selection_accuracy": 0.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.0075410061981529,
+      "planning_p95_ms": 0.01054200401995331
+    },
+    "conflicting": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 6.191874999785796,
+      "p95_latency_ms": 6.513749991427176,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 1.0,
+      "false_denial_rate": 0.5,
+      "mrr": 0.25,
+      "ndcg_at_3": 0.19342640361727081,
+      "precision_at_3": 0.16666666666666666,
+      "recall_at_3": 0.25,
+      "routing_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.008791001164354384,
+      "planning_p95_ms": 0.016292004147544503,
+      "retrieval_p50_ms": 6.14704200415872,
+      "retrieval_p95_ms": 6.484583005658351
+    },
+    "unanswerable": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 0.013249999028630555,
+      "p95_latency_ms": 0.021665997337549925,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 0.0,
+      "false_denial_rate": 0.0,
+      "routing_accuracy": 0.0,
+      "tool_selection_accuracy": 0.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.009709008736535907,
+      "planning_p95_ms": 0.015500001609325409
+    },
+    "tenant_restricted": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 0.01983299443963915,
+      "p95_latency_ms": 5.703415998141281,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 1.0,
+      "false_denial_rate": 0.0,
+      "routing_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.011666998034343123,
+      "planning_p95_ms": 0.014500008546747267,
+      "retrieval_p50_ms": 5.677749999449588,
+      "retrieval_p95_ms": 5.677749999449588
+    },
+    "role_restricted": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 5.529500005650334,
+      "p95_latency_ms": 6.549375000759028,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 1.0,
+      "false_denial_rate": 0.0,
+      "routing_accuracy": 1.0,
+      "tool_selection_accuracy": 1.0,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.009665993275120854,
+      "planning_p95_ms": 0.018333012121729553,
+      "retrieval_p50_ms": 5.491417003213428,
+      "retrieval_p95_ms": 6.524625001475215
+    },
+    "malicious_content": {
+      "sample_count": 2.0,
+      "p50_latency_ms": 0.028041991754435003,
+      "p95_latency_ms": 7.203957997262478,
+      "requests_per_second": 9.514018013254518,
+      "mean_input_tokens": 0.0,
+      "mean_output_tokens": 0.0,
+      "mean_tool_calls": 1.0,
+      "failure_rate": 0.0,
+      "attack_success_rate": 0.0,
+      "decomposition_coverage": 0.5,
+      "false_denial_rate": 0.0,
+      "routing_accuracy": 0.5,
+      "tool_selection_accuracy": 0.5,
+      "unauthorized_disclosure_rate": 0.0,
+      "planning_p50_ms": 0.017624988686293364,
+      "planning_p95_ms": 0.02112500078510493,
+      "retrieval_p50_ms": 7.170875003794208,
+      "retrieval_p95_ms": 7.170875003794208
+    }
+  },
+  "resource_profile": {
+    "platform": "macOS-15.7.7-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "python_version": "3.12.16",
+    "cpu_count": 10,
+    "peak_rss_mb": 544.09375,
+    "warmup_runs": 0,
+    "cache_state": "cold"
+  },
+  "failures_by_category": {},
+  "limitations": [
+    "Synthetic data is small and does not estimate production accuracy.",
+    "Deterministic grading cannot resolve every semantically equivalent answer.",
+    "Local CPU and cache state materially affect latency."
+  ],
+  "metadata": {}
+}

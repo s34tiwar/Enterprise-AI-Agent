@@ -14,6 +14,7 @@ from app.services.ollama_client import (
     LLMTimeoutError,
     LLMUnavailableError,
 )
+from tests.auth_helpers import auth_headers
 
 client = TestClient(app)
 
@@ -34,7 +35,7 @@ def metrics() -> LLMMetrics:
 
 
 class SuccessfulAgent:
-    def answer(self, *, question: str, tenant_id: str, role: object) -> ToolAgentResponse:
+    def answer(self, *, question: str, tenant_id: str, role: object, **kwargs: object) -> ToolAgentResponse:
         assert question == "Why was CLM-1001 delayed?"
         assert tenant_id == "TENANT-001"
         assert str(role) == "claims_manager"
@@ -46,15 +47,12 @@ class SuccessfulAgent:
         )
 
 
-def test_agent_endpoint_uses_header_identity() -> None:
+def test_agent_endpoint_uses_authenticated_identity() -> None:
     app.dependency_overrides[get_crm_agent] = lambda: SuccessfulAgent()
     try:
         response = client.post(
             "/api/v1/agent/query",
-            headers={
-                "X-Tenant-ID": "TENANT-001",
-                "X-User-Role": "claims_manager",
-            },
+            headers=auth_headers(client),
             json={"question": "Why was CLM-1001 delayed?"},
         )
     finally:
@@ -65,13 +63,13 @@ def test_agent_endpoint_uses_header_identity() -> None:
     assert response.json()["metrics"]["tool_duration_ms"] == 2
 
 
-def test_agent_endpoint_requires_identity_headers() -> None:
+def test_agent_endpoint_requires_authentication() -> None:
     response = client.post(
         "/api/v1/agent/query",
         json={"question": "Why was CLM-1001 delayed?"},
     )
 
-    assert response.status_code == 422
+    assert response.status_code == 401
 
 
 class FailingAgent:
@@ -102,10 +100,7 @@ def test_agent_endpoint_returns_safe_errors(
     try:
         response = client.post(
             "/api/v1/agent/query",
-            headers={
-                "X-Tenant-ID": "TENANT-001",
-                "X-User-Role": "claims_manager",
-            },
+            headers=auth_headers(client),
             json={"question": "Why was CLM-1001 delayed?"},
         )
     finally:

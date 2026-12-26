@@ -1,0 +1,34 @@
+[
+  {
+    "user_id": "USR-001",
+    "username": "alice",
+    "password_salt": "a1c3f5e7b9d10234",
+    "password_hash": "c800d290758c0e92f25f90079443e87df0d687f86dfdaa84970ce128715b709a",
+    "tenant_memberships": {"TENANT-001": ["claims_manager"]},
+    "enabled": true
+  },
+  {
+    "user_id": "USR-002",
+    "username": "casey",
+    "password_salt": "b2d4f6a8c0e11357",
+    "password_hash": "110408327e2294acbd3444200e1d9840ded797442a15b272157aea3100ea1da9",
+    "tenant_memberships": {"TENANT-001": ["customer_service"]},
+    "enabled": true
+  },
+  {
+    "user_id": "USR-003",
+    "username": "bob",
+    "password_salt": "c3e5a7b9d1f02468",
+    "password_hash": "5563b4d7d532bec9cc35be4754070eb572065822a9e5e2370ef70de67e14dab9",
+    "tenant_memberships": {"TENANT-002": ["claims_manager"]},
+    "enabled": true
+  },
+  {
+    "user_id": "USR-004",
+    "username": "dana",
+    "password_salt": "d4f6a8c0e2b13579",
+    "password_hash": "72ea4631a26dffbff27776ae5e03af5ccce75b13c0ac5a449a4a6d658e4964b5",
+    "tenant_memberships": {"TENANT-001": ["claims_adjuster"]},
+    "enabled": true
+  }
+]

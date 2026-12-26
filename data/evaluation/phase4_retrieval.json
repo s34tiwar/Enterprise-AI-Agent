@@ -1,0 +1,44 @@
+[
+  {
+    "case_id": "missing-physician-statement",
+    "question": "What should happen when an attending physician statement is missing?",
+    "tenant_id": "TENANT-001",
+    "roles": ["claims_manager"],
+    "relevant_document_ids": ["DOC-1001"]
+  },
+  {
+    "case_id": "pending-information-communication",
+    "question": "What can staff tell a customer about a pending-information claim?",
+    "tenant_id": "TENANT-001",
+    "roles": ["customer_service"],
+    "relevant_document_ids": ["DOC-1002"]
+  },
+  {
+    "case_id": "beneficiary-verification",
+    "question": "When must beneficiary identity be verified before payment?",
+    "tenant_id": "TENANT-001",
+    "roles": ["claims_manager"],
+    "relevant_document_ids": ["DOC-1003"]
+  },
+  {
+    "case_id": "employer-statement",
+    "question": "Which fields are required in a disability employer statement?",
+    "tenant_id": "TENANT-002",
+    "roles": ["claims_manager"],
+    "relevant_document_ids": ["DOC-2001"]
+  },
+  {
+    "case_id": "missing-health-payment",
+    "question": "What should happen when a health payment has not arrived after five business days?",
+    "tenant_id": "TENANT-002",
+    "roles": ["customer_service"],
+    "relevant_document_ids": ["DOC-2002"]
+  },
+  {
+    "case_id": "travel-denial-reconsideration",
+    "question": "How should a request to reconsider a travel claim denial be handled?",
+    "tenant_id": "TENANT-002",
+    "roles": ["claims_manager"],
+    "relevant_document_ids": ["DOC-2003"]
+  }
+]

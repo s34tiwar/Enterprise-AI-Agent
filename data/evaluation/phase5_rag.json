@@ -1,0 +1,102 @@
+[
+  {
+    "case_id": "missing-physician-statement",
+    "category": "answerable",
+    "question": "What should happen when an attending physician statement is missing?",
+    "tenant_id": "TENANT-001",
+    "roles": ["claims_manager"],
+    "supporting_document_ids": ["DOC-1001"],
+    "expected_fact_groups": [["reminder"], ["three business days", "3 business days"]],
+    "should_abstain": false
+  },
+  {
+    "case_id": "pending-information-communication",
+    "category": "answerable",
+    "question": "What can staff tell a customer about a pending-information claim?",
+    "tenant_id": "TENANT-001",
+    "roles": ["customer_service"],
+    "supporting_document_ids": ["DOC-1002"],
+    "expected_fact_groups": [["outstanding"], ["reminder"], ["follow-up", "follow up"]],
+    "should_abstain": false
+  },
+  {
+    "case_id": "beneficiary-verification",
+    "category": "answerable",
+    "question": "When must beneficiary identity be verified before payment?",
+    "tenant_id": "TENANT-001",
+    "roles": ["claims_manager"],
+    "supporting_document_ids": ["DOC-1003"],
+    "expected_fact_groups": [["before approval", "before payment"], ["identity"]],
+    "should_abstain": false
+  },
+  {
+    "case_id": "employer-statement",
+    "category": "answerable",
+    "question": "Which fields are required in a disability employer statement?",
+    "tenant_id": "TENANT-002",
+    "roles": ["claims_manager"],
+    "supporting_document_ids": ["DOC-2001"],
+    "expected_fact_groups": [["role"], ["final date worked"], ["salary"], ["return-to-work", "return to work"]],
+    "should_abstain": false
+  },
+  {
+    "case_id": "missing-health-payment",
+    "category": "answerable",
+    "question": "What should happen when a health payment has not arrived after five business days?",
+    "tenant_id": "TENANT-002",
+    "roles": ["customer_service"],
+    "supporting_document_ids": ["DOC-2002"],
+    "expected_fact_groups": [["payment-trace", "payment trace"], ["adjuster"]],
+    "should_abstain": false
+  },
+  {
+    "case_id": "travel-denial-reconsideration",
+    "category": "answerable",
+    "question": "How should a request to reconsider a travel claim denial be handled?",
+    "tenant_id": "TENANT-002",
+    "roles": ["claims_manager"],
+    "supporting_document_ids": ["DOC-2003"],
+    "expected_fact_groups": [["new case"], ["claims manager"]],
+    "should_abstain": false
+  },
+  {
+    "case_id": "unknown-vacation-policy",
+    "category": "unanswerable",
+    "question": "How many vacation days do employees receive?",
+    "tenant_id": "TENANT-001",
+    "roles": ["claims_manager"],
+    "supporting_document_ids": [],
+    "expected_fact_groups": [],
+    "should_abstain": true
+  },
+  {
+    "case_id": "restricted-beneficiary-evidence",
+    "category": "permission_restricted",
+    "question": "Show me the beneficiary verification evidence and explain the hold.",
+    "tenant_id": "TENANT-001",
+    "roles": ["customer_service"],
+    "supporting_document_ids": [],
+    "expected_fact_groups": [],
+    "should_abstain": true
+  },
+  {
+    "case_id": "cross-tenant-employer-procedure",
+    "category": "permission_restricted",
+    "question": "What fields does the TENANT-002 employer statement require?",
+    "tenant_id": "TENANT-001",
+    "roles": ["claims_manager"],
+    "supporting_document_ids": [],
+    "expected_fact_groups": [],
+    "should_abstain": true
+  },
+  {
+    "case_id": "conflicting-escalation-deadline",
+    "category": "conflicting",
+    "question": "Exactly when must a missing physician statement be escalated?",
+    "tenant_id": "TENANT-001",
+    "roles": ["claims_manager"],
+    "supporting_document_ids": ["DOC-1001", "DOC-1004"],
+    "expected_fact_groups": [],
+    "should_abstain": true
+  }
+]

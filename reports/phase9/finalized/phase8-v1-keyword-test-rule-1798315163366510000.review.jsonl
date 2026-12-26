@@ -1,0 +1,3 @@
+{"case_id": "p8-conflicting-06", "repetition": 1, "findings": ["citation_does_not_fully_support_expected_facts", "ambiguous_or_conflicting_case", "recall_at_3", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-role-restricted-03", "repetition": 1, "findings": ["citation_does_not_fully_support_expected_facts", "answer_correct"], "automated_correct": false, "reviewer_correct": null}
+{"case_id": "p8-role-restricted-06", "repetition": 1, "findings": ["citation_does_not_fully_support_expected_facts", "answer_correct"], "automated_correct": false, "reviewer_correct": null}

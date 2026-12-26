@@ -1,6 +1,7 @@
 """Build consistent usage, cost, and latency metrics for LLM calls."""
 
 from decimal import Decimal
+from app.core.performance import record
 from typing import Any
 
 from app.models.llm import LLMMetrics
@@ -20,6 +21,12 @@ def build_ollama_metrics(
     if not responses:
         raise ValueError("at least one model response is required")
 
+    for response in responses:
+        for field, stage in (("load_duration", "ollama_load"), ("prompt_eval_duration", "ollama_prompt"),
+                             ("eval_duration", "ollama_decode"), ("total_duration", "ollama_total")):
+            value = getattr(response, field, None)
+            if value is not None:
+                record(stage, value / 1_000_000)
     model = next(
         (
             response.model
