@@ -1,5 +1,7 @@
 # Enterprise Knowledge AI Agent
 
+<img width="1787" height="809" alt="image" src="https://github.com/user-attachments/assets/1a0dd90e-ede1-4455-95d3-25a76880c3bc" />
+
 **Atlas** answers questions about insurance claims by combining customer records with internal procedures. It shows which sources it used, which tools ran, and how long the request took.
 
 I built this independent prototype to explore how an AI agent can answer a question across multiple systems while respecting each user's access permissions. The project uses synthetic data, a Salesforce-style mock CRM, and a local Qwen model. It requires no company credentials or paid model API.
@@ -41,6 +43,8 @@ flowchart LR
 ```
 
 The ingestion pipeline supports TXT, Markdown, text-based PDF, and JSON. It preserves source metadata, splits documents into chunks, and uses fingerprints to skip unchanged content during indexing.
+
+<img width="1798" height="911" alt="image" src="https://github.com/user-attachments/assets/d881fe5b-6527-42ce-aa14-3acd8e44844b" />
 
 ## Run locally
 
